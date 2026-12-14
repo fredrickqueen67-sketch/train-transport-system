@@ -100,4 +100,7 @@
         lblTotalFare.Text = "Total Fare: KES 0"
     End Sub
 
+    Private Sub ComboBox1_SelectedIndexChanged(sender As Object, e As EventArgs) Handles cmbClass.SelectedIndexChanged
+
+    End Sub
 End Class
