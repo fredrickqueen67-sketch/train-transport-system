@@ -22,130 +22,141 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        TextBox1 = New TextBox()
-        ComboBox1 = New ComboBox()
-        ComboBox2 = New ComboBox()
-        NumericUpDown1 = New NumericUpDown()
-        Label1 = New Label()
-        Button1 = New Button()
-        Button2 = New Button()
-        Button3 = New Button()
-        DataGridView1 = New DataGridView()
-        CType(NumericUpDown1, ComponentModel.ISupportInitialize).BeginInit()
-        CType(DataGridView1, ComponentModel.ISupportInitialize).BeginInit()
+        txtPassengerName = New TextBox()
+        cmbOrigin = New ComboBox()
+        cmbDestination = New ComboBox()
+        numTickets = New NumericUpDown()
+        lblTotalFare = New Label()
+        btnCalculate = New Button()
+        btnBook = New Button()
+        btnClear = New Button()
+        dgvBookings = New DataGridView()
+        cmbClass = New ComboBox()
+        CType(numTickets, ComponentModel.ISupportInitialize).BeginInit()
+        CType(dgvBookings, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
-        ' TextBox1
+        ' txtPassengerName
         ' 
-        TextBox1.Location = New Point(12, 12)
-        TextBox1.Name = "TextBox1"
-        TextBox1.Size = New Size(188, 23)
-        TextBox1.TabIndex = 0
-        TextBox1.Text = "Input passenger's full name"
+        txtPassengerName.Location = New Point(12, 12)
+        txtPassengerName.Name = "txtPassengerName"
+        txtPassengerName.Size = New Size(188, 23)
+        txtPassengerName.TabIndex = 0
+        txtPassengerName.Text = "Input passenger's full name"
         ' 
-        ' ComboBox1
+        ' cmbOrigin
         ' 
-        ComboBox1.FormattingEnabled = True
-        ComboBox1.Location = New Point(-2, 51)
-        ComboBox1.Name = "ComboBox1"
-        ComboBox1.Size = New Size(227, 23)
-        ComboBox1.TabIndex = 1
-        ComboBox1.Text = vbLf & vbTab & "Select departure station" & vbLf
+        cmbOrigin.FormattingEnabled = True
+        cmbOrigin.Location = New Point(-2, 51)
+        cmbOrigin.Name = "cmbOrigin"
+        cmbOrigin.Size = New Size(227, 23)
+        cmbOrigin.TabIndex = 1
+        cmbOrigin.Text = vbLf & vbTab & "Select departure station" & vbLf
         ' 
-        ' ComboBox2
+        ' cmbDestination
         ' 
-        ComboBox2.FormattingEnabled = True
-        ComboBox2.Location = New Point(12, 125)
-        ComboBox2.Name = "ComboBox2"
-        ComboBox2.Size = New Size(188, 23)
-        ComboBox2.TabIndex = 2
-        ComboBox2.Text = vbLf & vbTab & "Select arrival station" & vbLf
+        cmbDestination.FormattingEnabled = True
+        cmbDestination.Location = New Point(12, 125)
+        cmbDestination.Name = "cmbDestination"
+        cmbDestination.Size = New Size(188, 23)
+        cmbDestination.TabIndex = 2
+        cmbDestination.Text = vbLf & vbTab & "Select arrival station" & vbLf
         ' 
-        ' NumericUpDown1
+        ' numTickets
         ' 
-        NumericUpDown1.Location = New Point(33, 195)
-        NumericUpDown1.Maximum = New Decimal(New Integer() {20, 0, 0, 0})
-        NumericUpDown1.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
-        NumericUpDown1.Name = "NumericUpDown1"
-        NumericUpDown1.Size = New Size(120, 23)
-        NumericUpDown1.TabIndex = 3
-        NumericUpDown1.Value = New Decimal(New Integer() {1, 0, 0, 0})
+        numTickets.Location = New Point(33, 195)
+        numTickets.Maximum = New Decimal(New Integer() {20, 0, 0, 0})
+        numTickets.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
+        numTickets.Name = "numTickets"
+        numTickets.Size = New Size(120, 23)
+        numTickets.TabIndex = 3
+        numTickets.Value = New Decimal(New Integer() {1, 0, 0, 0})
         ' 
-        ' Label1
+        ' lblTotalFare
         ' 
-        Label1.AutoSize = True
-        Label1.Location = New Point(606, 197)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(153, 15)
-        Label1.TabIndex = 4
-        Label1.Text = "(Set Text = Total Fare: KES 0)"
+        lblTotalFare.AutoSize = True
+        lblTotalFare.Location = New Point(606, 197)
+        lblTotalFare.Name = "lblTotalFare"
+        lblTotalFare.Size = New Size(154, 15)
+        lblTotalFare.TabIndex = 4
+        lblTotalFare.Text = "(Set Text = Total Fare: KES 0)"
         ' 
-        ' Button1
+        ' btnCalculate
         ' 
-        Button1.Location = New Point(457, 125)
-        Button1.Name = "Button1"
-        Button1.Size = New Size(75, 23)
-        Button1.TabIndex = 5
-        Button1.Text = "Calculate Fare"
-        Button1.UseVisualStyleBackColor = True
+        btnCalculate.Location = New Point(457, 125)
+        btnCalculate.Name = "btnCalculate"
+        btnCalculate.Size = New Size(75, 23)
+        btnCalculate.TabIndex = 5
+        btnCalculate.Text = "Calculate Fare"
+        btnCalculate.UseVisualStyleBackColor = True
         ' 
-        ' Button2
+        ' btnBook
         ' 
-        Button2.Location = New Point(448, 74)
-        Button2.Name = "Button2"
-        Button2.Size = New Size(75, 23)
-        Button2.TabIndex = 6
-        Button2.Text = " Book Ticket"
-        Button2.UseVisualStyleBackColor = True
+        btnBook.Location = New Point(448, 74)
+        btnBook.Name = "btnBook"
+        btnBook.Size = New Size(75, 23)
+        btnBook.TabIndex = 6
+        btnBook.Text = " Book Ticket"
+        btnBook.UseVisualStyleBackColor = True
         ' 
-        ' Button3
+        ' btnClear
         ' 
-        Button3.Location = New Point(420, 16)
-        Button3.Name = "Button3"
-        Button3.Size = New Size(75, 23)
-        Button3.TabIndex = 7
-        Button3.Text = "Clear"
-        Button3.UseVisualStyleBackColor = True
+        btnClear.Location = New Point(420, 16)
+        btnClear.Name = "btnClear"
+        btnClear.Size = New Size(75, 23)
+        btnClear.TabIndex = 7
+        btnClear.Text = "Clear"
+        btnClear.UseVisualStyleBackColor = True
         ' 
-        ' DataGridView1
+        ' dgvBookings
         ' 
-        DataGridView1.AccessibleName = vbLf & "Displays booked tickets in a table" & vbLf
-        DataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
-        DataGridView1.Location = New Point(283, 168)
-        DataGridView1.Name = "DataGridView1"
-        DataGridView1.Size = New Size(240, 150)
-        DataGridView1.TabIndex = 8
+        dgvBookings.AccessibleName = vbLf & "Displays booked tickets in a table" & vbLf
+        dgvBookings.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize
+        dgvBookings.Location = New Point(283, 168)
+        dgvBookings.Name = "dgvBookings"
+        dgvBookings.Size = New Size(240, 150)
+        dgvBookings.TabIndex = 8
+        ' 
+        ' cmbClass
+        ' 
+        cmbClass.FormattingEnabled = True
+        cmbClass.Location = New Point(30, 159)
+        cmbClass.Name = "cmbClass"
+        cmbClass.Size = New Size(121, 23)
+        cmbClass.TabIndex = 9
         ' 
         ' Form1
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(854, 383)
-        Controls.Add(DataGridView1)
-        Controls.Add(Button3)
-        Controls.Add(Button2)
-        Controls.Add(Button1)
-        Controls.Add(Label1)
-        Controls.Add(NumericUpDown1)
-        Controls.Add(ComboBox2)
-        Controls.Add(ComboBox1)
-        Controls.Add(TextBox1)
+        Controls.Add(cmbClass)
+        Controls.Add(dgvBookings)
+        Controls.Add(btnClear)
+        Controls.Add(btnBook)
+        Controls.Add(btnCalculate)
+        Controls.Add(lblTotalFare)
+        Controls.Add(numTickets)
+        Controls.Add(cmbDestination)
+        Controls.Add(cmbOrigin)
+        Controls.Add(txtPassengerName)
         Name = "Form1"
         Text = "Form1"
-        CType(NumericUpDown1, ComponentModel.ISupportInitialize).EndInit()
-        CType(DataGridView1, ComponentModel.ISupportInitialize).EndInit()
+        CType(numTickets, ComponentModel.ISupportInitialize).EndInit()
+        CType(dgvBookings, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
 
-    Friend WithEvents TextBox1 As TextBox
-    Friend WithEvents ComboBox1 As ComboBox
-    Friend WithEvents ComboBox2 As ComboBox
-    Friend WithEvents NumericUpDown1 As NumericUpDown
-    Friend WithEvents Label1 As Label
-    Friend WithEvents Button1 As Button
-    Friend WithEvents Button2 As Button
-    Friend WithEvents Button3 As Button
-    Friend WithEvents DataGridView1 As DataGridView
+    Friend WithEvents txtPassengerName As TextBox
+    Friend WithEvents cmbOrigin As ComboBox
+    Friend WithEvents cmbDestination As ComboBox
+    Friend WithEvents numTickets As NumericUpDown
+    Friend WithEvents lblTotalFare As Label
+    Friend WithEvents btnCalculate As Button
+    Friend WithEvents btnBook As Button
+    Friend WithEvents btnClear As Button
+    Friend WithEvents dgvBookings As DataGridView
+    Friend WithEvents cmbClass As ComboBox
 
 End Class
