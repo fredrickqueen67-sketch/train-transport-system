@@ -23,8 +23,8 @@ Partial Class frmDashboard
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
         Label1 = New Label()
-        Me.btnBooking = New Button()
-        btnLogout = New Button()
+        btnTrains = New Button()
+        btnSchedule = New Button()
         SuspendLayout()
         ' 
         ' Label1
@@ -36,31 +36,32 @@ Partial Class frmDashboard
         Label1.TabIndex = 0
         Label1.Text = "Welcome to Dashboard"
         ' 
-        ' btnBooking
+        ' btnTrains
         ' 
-        Me.btnBooking.Location = New Point(5, 31)
-        Me.btnBooking.Name = "btnBooking"
-        Me.btnBooking.Size = New Size(75, 23)
-        Me.btnBooking.TabIndex = 1
-        Me.btnBooking.Text = "Book Ticket"
-        Me.btnBooking.UseVisualStyleBackColor = True
+        btnTrains.Location = New Point(0, 26)
+        btnTrains.Name = "btnTrains"
+        btnTrains.Size = New Size(75, 23)
+        btnTrains.TabIndex = 3
+        btnTrains.Text = "Trains"
+        btnTrains.UseVisualStyleBackColor = True
         ' 
-        ' btnLogout
+        ' btnSchedule
         ' 
-        btnLogout.Location = New Point(1, 69)
-        btnLogout.Name = "btnLogout"
-        btnLogout.Size = New Size(75, 23)
-        btnLogout.TabIndex = 2
-        btnLogout.Text = "Logout"
-        btnLogout.UseVisualStyleBackColor = True
+        btnSchedule.Location = New Point(1, 67)
+        btnSchedule.Name = "btnSchedule"
+        btnSchedule.Size = New Size(75, 23)
+        btnSchedule.TabIndex = 4
+        btnSchedule.Text = "Schedule"
+        btnSchedule.TextAlign = ContentAlignment.MiddleLeft
+        btnSchedule.UseVisualStyleBackColor = True
         ' 
         ' frmDashboard
         ' 
-        AutoScaleDimensions = New SizeF(7F, 15F)
+        AutoScaleDimensions = New SizeF(7.0F, 15.0F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
-        Controls.Add(btnLogout)
-        Controls.Add(Me.btnBooking)
+        Controls.Add(btnSchedule)
+        Controls.Add(btnTrains)
         Controls.Add(Label1)
         Name = "frmDashboard"
         Text = "Dashboard"
@@ -69,6 +70,6 @@ Partial Class frmDashboard
     End Sub
 
     Friend WithEvents Label1 As Label
-    Friend WithEvents btnBooking As Button
-    Friend WithEvents btnLogout As Button
+    Friend WithEvents btnTrains As Button
+    Friend WithEvents btnSchedule As Button
 End Class
